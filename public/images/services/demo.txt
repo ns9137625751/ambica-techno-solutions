@@ -1,0 +1,20 @@
+Demo images for services:
+
+1. laser-cutting.jpg - Precision laser cutting machine in action
+2. fabrication.jpg - Metal fabrication workshop
+3. machinery.jpg - Industrial machinery development
+4. banding.jpg - Banding equipment and process
+5. garbage-machine.jpg - Waste management machinery
+6. elevator-parts.jpg - Elevator components manufacturing
+7. camera-service.jpg - Security camera installation
+8. industrial-racks.jpg - Industrial storage rack systems
+
+Use these placeholder URLs for demo:
+- https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800&h=600&fit=crop (laser cutting)
+- https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&h=600&fit=crop (fabrication)
+- https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800&h=600&fit=crop (machinery)
+- https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800&h=600&fit=crop (banding)
+- https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop (garbage machine)
+- https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800&h=600&fit=crop (elevator parts)
+- https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop (camera service)
+- https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&h=600&fit=crop (industrial racks)
